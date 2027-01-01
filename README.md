@@ -16,7 +16,7 @@ The project combines my professional background in healthcare operations, revenu
 ## Data Source
 
 [CMS Hospital General Information Dataset](https://data.cms.gov/provider-data/dataset/xubh-q36u)
-
+[Download the original project dataset (CSV)](data/Hospital_General_Information_2.csv)
 Dataset downloaded: December 30, 2026
 
 - 5,435 hospital facility records
